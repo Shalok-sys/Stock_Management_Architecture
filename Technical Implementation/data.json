@@ -1,0 +1,22 @@
+{
+  "store-1": {
+    "Aisle-1-S01": {
+      "stock_latest_weight": -800,
+      "unitWeightG": 800,
+      "stockName": "Bread Shelf",
+      "lastUpdated": "2025-09-10T05:49:33.850Z"
+    },
+    "Aisle-2-S05": {
+      "stock_latest_weight": 93843720,
+      "unitWeightG": 2100,
+      "stockName": "Dairy Fridge",
+      "lastUpdated": "2025-09-10T05:51:03.857Z"
+    },
+    "Aisle-3-S03": {
+      "stock_latest_weight": 0,
+      "unitWeightG": 700,
+      "stockName": "Egg Shelf",
+      "lastUpdated": "2025-09-10T05:55:03.272Z"
+    }
+  }
+}
